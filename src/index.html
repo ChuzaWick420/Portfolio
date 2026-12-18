@@ -38,13 +38,270 @@
 <!-- TODO: read the following HTML TODOS to create your stunning portfolio website -->
 
 <body>
-  <div id="top"></div>
+  <div id="top">
+    <!--NOTE: Forcing parcel to compile these pages as well-->
+    <a href="websites/index.html"></a>
+    <a href="games/index.html"></a>
+    <a href="tools/index.html"></a>
+    <a href="graphics/index.html"></a>
+    <a href="documentation/index.html"></a>
+  </div>
 
-  <include src="sections/hero.html"></include>
-  <include src="sections/about.html"></include>
-  <include src="sections/projects.html"></include>
-  <include src="sections/contact.html"></include>
-  <include src="sections/footer.html"></include>
+  <!-- NOTE: **** Hero Section **** -->
+  <section id="hero" class="jumbotron">
+    <div class="container">
+      <h1 class="hero-title load-hidden">
+        Need something technical, written, documented, or automated?
+        <br />
+        <span class="text-color-main">Muhammad Zaid (@ChuzaWick420)</span> can help.
+      </h1>
+      <p class="hero-cta load-hidden">
+        <a rel="noreferrer" class="cta-btn cta-btn--hero" href="#about">Know more</a>
+      </p>
+    </div>
+  </section>
+  <!-- /END Hero Section -->
+
+  <!-- NOTE: **** About Section **** -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title load-hidden">About me</h2>
+      <div class="row about-wrapper">
+        <div class="col-md-6 col-sm-12">
+          <div class="about-wrapper__image load-hidden">
+            <img alt="Profile Image" class="img-fluid rounded shadow-lg" height="auto" width="300px"
+              src="assets/profile.png" alt="Profile Image" />
+          </div>
+        </div>
+        <div class="col-md-6 col-sm-12">
+          <div class="about-wrapper__info load-hidden">
+            <p class="about-wrapper__info-text">
+              I'm a Computer Science graduate who enjoys both building things and putting ideas into words. I work with
+              Python and C++, and my projects range from web publishing automation and game development to multithreaded
+              graphics programming. I also provide writing, technical documentation, transcription, and
+              document-formatting services, with a strong foundation in software architecture, algorithms, data
+              structures, version control, and mathematics.
+            </p>
+            <!-- <p class="about-wrapper__info-text"> -->
+            <!--   I am a generalist who likes to delve into nerdy things and put them to use. -->
+            <!-- </p> -->
+            <span class="d-flex mt-3">
+              <a rel="noreferrer" target="_blank" class="cta-btn cta-btn--resume" href="assets/M_Zaid_Resume.pdf">
+                View Resume
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- /END About Section -->
+
+  <!-- NOTE: **** Projects Section **** -->
+  <section id="projects">
+    <div class="container">
+      <div class="project-wrapper">
+        <h2 class="section-title">Projects</h2>
+
+        <!-- NOTE: each .row is a project -->
+        <div class="row">
+          <div class="col-lg-4 col-sm-12">
+            <div class="project-wrapper__text load-hidden">
+              <h3 class="project-wrapper__text-title">Websites</h3>
+              <div>
+                <p class="mb-4">
+                  Developed Websites
+                </p>
+              </div>
+              <a rel="noreferrer" class="cta-btn cta-btn--hero" href="websites/">
+                Take a look
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-8 col-sm-12">
+            <div class="project-wrapper__image load-hidden">
+              <a rel="noreferrer" href="websites/">
+                <div data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5"
+                  class="thumbnail rounded js-tilt">
+                  <img alt="Project Image" class="img-fluid" src="assets/project.jpg" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- /END Project -->
+
+        <!-- NOTE: each .row is a project -->
+        <div class="row">
+          <div class="col-lg-4 col-sm-12">
+            <div class="project-wrapper__text load-hidden">
+              <h3 class="project-wrapper__text-title">Games</h3>
+              <div>
+                <p class="mb-4">
+                  Developed Games
+                </p>
+              </div>
+              <a rel="noreferrer" class="cta-btn cta-btn--hero" href="games/">
+                Take a look
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-8 col-sm-12">
+            <div class="project-wrapper__image load-hidden">
+              <a rel="noreferrer" href="games/">
+                <div data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5"
+                  class="thumbnail rounded js-tilt">
+                  <img alt="Project Image" class="img-fluid" src="assets/project.jpg" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- /END Project -->
+
+        <!-- NOTE: each .row is a project -->
+        <div class="row">
+          <div class="col-lg-4 col-sm-12">
+            <div class="project-wrapper__text load-hidden">
+              <h3 class="project-wrapper__text-title">Computer Graphics</h3>
+              <div>
+                <p class="mb-4">
+                  Developed Computer Graphics
+                </p>
+              </div>
+              <a rel="noreferrer" class="cta-btn cta-btn--hero" href="graphics/">
+                Take a look
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-8 col-sm-12">
+            <div class="project-wrapper__image load-hidden">
+              <a rel="noreferrer" href="graphics/">
+                <div data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5"
+                  class="thumbnail rounded js-tilt">
+                  <img alt="Project Image" class="img-fluid" src="assets/project.jpg" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- /END Project -->
+
+        <!-- NOTE: each .row is a project -->
+        <div class="row">
+          <div class="col-lg-4 col-sm-12">
+            <div class="project-wrapper__text load-hidden">
+              <h3 class="project-wrapper__text-title">Documentation</h3>
+              <div>
+                <p class="mb-4">
+                  Developed Documentation
+                </p>
+              </div>
+              <a rel="noreferrer" class="cta-btn cta-btn--hero" href="documentation/">
+                Take a look
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-8 col-sm-12">
+            <div class="project-wrapper__image load-hidden">
+              <a rel="noreferrer" href="documentation/">
+                <div data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5"
+                  class="thumbnail rounded js-tilt">
+                  <img alt="Project Image" class="img-fluid" src="assets/project.jpg" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- /END Project -->
+
+        <!-- NOTE: each .row is a project -->
+        <div class="row">
+          <div class="col-lg-4 col-sm-12">
+            <div class="project-wrapper__text load-hidden">
+              <h3 class="project-wrapper__text-title">Tools</h3>
+              <div>
+                <p class="mb-4">
+                  Developed Tools
+                </p>
+              </div>
+              <a rel="noreferrer" class="cta-btn cta-btn--hero" href="tools/">
+                Take a look
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-8 col-sm-12">
+            <div class="project-wrapper__image load-hidden">
+              <a rel="noreferrer" href="tools/">
+                <div data-tilt data-tilt-max="4" data-tilt-glare="true" data-tilt-max-glare="0.5"
+                  class="thumbnail rounded js-tilt">
+                  <img alt="Project Image" class="img-fluid" src="assets/project.jpg" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- /END Project -->
+
+      </div>
+    </div>
+  </section>
+  <!-- /END Projects Section -->
+
+  <!-- NOTE: **** Contact Section **** -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-wrapper load-hidden">
+        <p class="contact-wrapper__text">zaiddadev@gmail.com</p>
+        <a rel="noreferrer" target="_blank" class="cta-btn cta-btn--resume" href="mailto:zaiddadev@gmail.com">Reach
+          out</a>
+      </div>
+    </div>
+  </section>
+  <!-- /END Contact Section -->
+
+  <!-- NOTE: **** Footer Section **** -->
+  <footer class="footer navbar-static-bottom">
+    <div class="container">
+      <a rel="noreferrer" href="#top" class="back-to-top">
+        <i class="fa fa-angle-up fa-2x" aria-hidden="true"></i>
+      </a>
+      <div class="social-links">
+        <a rel="noreferrer" href="https://devpost.com/ChuzaWick420" target="_blank">
+          <i class="si si-devpost"></i>
+        </a>
+        <a rel="noreferrer" href="https://monkeytype.com/profile/ChuzaWick420" target="_blank">
+          <i class="si si-monkeytype"></i>
+        </a>
+        <a rel="noreferrer" href="https://www.linkedin.com/in/MuhammadZaid1735/" target="_blank">
+          <i class="fa-brands fa-linkedin fa-inverse"></i>
+        </a>
+        <a rel="noreferrer" href="https://github.com/ChuzaWick420" target="_blank">
+          <i class="fa-brands fa-github fa-inverse"></i>
+        </a>
+        <a rel="noreferrer" href="https://www.patreon.com/c/ChuzaWick420" target="_blank">
+          <i class="fa-brands fa-patreon"></i>
+        </a>
+        <a rel="noreferrer" href="https://www.fiverr.com/chuzawick420" target="_blank">
+          <i class="si si-fiverr"></i>
+        </a>
+        <a rel="noreferrer" href="https://www.freelancer.com/u/ChuzaWick420" target="_blank">
+          <i class="si si-freelancer"></i>
+        </a>
+      </div>
+
+      <hr />
+
+      <!-- NOTE: if you want to give me some credit, it will be huge for me! if not, put your data on it -->
+      <p class="footer__text">
+        © 2021 - Template developed by
+        <a rel="noreferrer" href="https://github.com/cobiwave" target="_blank">Jacobo Martínez</a>
+      </p>
+
+    </div>
+  </footer>
+  <!-- /END Footer Section -->
 
   <script defer type="module" src="index.js"></script>
 </body>
