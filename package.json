@@ -5,8 +5,8 @@
   "description": "A clean, beautiful and responsive portfolio template for Developers!",
   "source": "src/index.html",
   "scripts": {
-    "start": "parcel",
-    "build": "parcel build --public-url ./"
+    "start": "parcel src/index.html src/websites/index.html src/games/index.html src/computer-graphics/index.html src/documentation/index.html src/tools/index.html",
+    "build": "parcel build src/index.html src/websites/index.html src/games/index.html src/computer-graphics/index.html src/documentation/index.html src/tools/index.html --dist-dir dist --public-url /Portfolio/"
   },
   "repository": {
     "type": "git",
