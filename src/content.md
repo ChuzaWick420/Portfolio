@@ -155,6 +155,10 @@
     - Title: Ray Tracing
     - Link: https://github.com/ChuzaWick420/rayTracing
 - Resume Template
+    - Content: A JSON driven ATS friendly resume template, written in typst with control over content, fonts and colors.
+    - Title: ATS Friendly Resume Template
+    - Link: https://github.com/ChuzaWick420/resume_template
+
 
 ## Links
 - https://www.instagram.com/chuzawick420/
